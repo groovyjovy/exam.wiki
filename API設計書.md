@@ -53,6 +53,17 @@ FQDNは省略し、パスパラメータのみ記述する
 #### レスポンス
 - ボディ
 ```
+[
+    {
+        "title": "title",
+        "author": "satou",
+        "price": 123
+    },
+    {
+        "title": "title2",
+        "author": "sasaki",
+        "price": 123
+    },...
 ```
 - ステータスコード
     - 200
